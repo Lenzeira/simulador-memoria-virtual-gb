@@ -1,0 +1,296 @@
+======================================================================
+SIMULADOR DE MEMÓRIA VIRTUAL - TRABALHO GB
+======================================================================
+Memória principal: 64 KB
+Memória virtual: 1024 KB
+Tamanho da página/frame: 8 KB
+Quantidade de frames físicos: 8
+Quantidade de páginas virtuais: 128
+Algoritmo de substituição: FIFO
+======================================================================
+
+MODO THREADS
+Este modo executa dois processos leves acessando a mesma MMU.
+
+[THREAD] Processo-A iniciou.
+
+[INSTRUÇÃO]
+Processo: P1 - Processo-A
+Endereço virtual gerado: 0x0A5CD
+Página virtual: 5
+Offset: 1485
+[PAGE FAULT] Página 5 não está na memória principal.
+[CARGA] Existe frame livre.
+[CARGA] Página 5 será carregada no frame 0.
+[TABELA] Tabela de páginas atualizada.
+[TRADUÇÃO] Endereço físico = frame 0 * 8192 + offset 1485
+[TRADUÇÃO] Endereço físico gerado: 0x05CD
+[CONTEÚDO] Conteúdo acessado: 65 decimal / 0x41 hexadecimal
+
+[THREAD] Processo-B iniciou.
+
+[INSTRUÇÃO]
+Processo: P2 - Processo-B
+Endereço virtual gerado: 0x07E32
+Página virtual: 3
+Offset: 7730
+[PAGE FAULT] Página 3 não está na memória principal.
+[CARGA] Existe frame livre.
+[CARGA] Página 3 será carregada no frame 1.
+[TABELA] Tabela de páginas atualizada.
+[TRADUÇÃO] Endereço físico = frame 1 * 8192 + offset 7730
+[TRADUÇÃO] Endereço físico gerado: 0x3E32
+[CONTEÚDO] Conteúdo acessado: 163 decimal / 0xA3 hexadecimal
+
+[INSTRUÇÃO]
+Processo: P1 - Processo-A
+Endereço virtual gerado: 0x04D3C
+Página virtual: 2
+Offset: 3388
+[PAGE FAULT] Página 2 não está na memória principal.
+[CARGA] Existe frame livre.
+[CARGA] Página 2 será carregada no frame 2.
+[TABELA] Tabela de páginas atualizada.
+[TRADUÇÃO] Endereço físico = frame 2 * 8192 + offset 3388
+[TRADUÇÃO] Endereço físico gerado: 0x4D3C
+[CONTEÚDO] Conteúdo acessado: 125 decimal / 0x7D hexadecimal
+
+[INSTRUÇÃO]
+Processo: P2 - Processo-B
+Endereço virtual gerado: 0x13D57
+Página virtual: 9
+Offset: 7511
+[PAGE FAULT] Página 9 não está na memória principal.
+[CARGA] Existe frame livre.
+[CARGA] Página 9 será carregada no frame 3.
+[TABELA] Tabela de páginas atualizada.
+[TRADUÇÃO] Endereço físico = frame 3 * 8192 + offset 7511
+[TRADUÇÃO] Endereço físico gerado: 0x7D57
+[CONTEÚDO] Conteúdo acessado: 46 decimal / 0x2E hexadecimal
+
+[INSTRUÇÃO]
+Processo: P1 - Processo-A
+Endereço virtual gerado: 0x0CA26
+Página virtual: 6
+Offset: 2598
+[PAGE FAULT] Página 6 não está na memória principal.
+[CARGA] Existe frame livre.
+[CARGA] Página 6 será carregada no frame 4.
+[TABELA] Tabela de páginas atualizada.
+[TRADUÇÃO] Endereço físico = frame 4 * 8192 + offset 2598
+[TRADUÇÃO] Endereço físico gerado: 0x8A26
+[CONTEÚDO] Conteúdo acessado: 171 decimal / 0xAB hexadecimal
+
+[INSTRUÇÃO]
+Processo: P2 - Processo-B
+Endereço virtual gerado: 0x1299E
+Página virtual: 9
+Offset: 2462
+[HIT] Página 9 já está na memória principal.
+[HIT] Página encontrada no frame 3.
+[TRADUÇÃO] Endereço físico = frame 3 * 8192 + offset 2462
+[TRADUÇÃO] Endereço físico gerado: 0x699E
+[CONTEÚDO] Conteúdo acessado: 117 decimal / 0x75 hexadecimal
+
+[INSTRUÇÃO]
+Processo: P1 - Processo-A
+Endereço virtual gerado: 0x14D47
+Página virtual: 10
+Offset: 3399
+[PAGE FAULT] Página 10 não está na memória principal.
+[CARGA] Existe frame livre.
+[CARGA] Página 10 será carregada no frame 5.
+[TABELA] Tabela de páginas atualizada.
+[TRADUÇÃO] Endereço físico = frame 5 * 8192 + offset 3399
+[TRADUÇÃO] Endereço físico gerado: 0xAD47
+[CONTEÚDO] Conteúdo acessado: 16 decimal / 0x10 hexadecimal
+
+[INSTRUÇÃO]
+Processo: P2 - Processo-B
+Endereço virtual gerado: 0x0D9BE
+Página virtual: 6
+Offset: 6590
+[PAGE FAULT] Página 6 não está na memória principal.
+[CARGA] Existe frame livre.
+[CARGA] Página 6 será carregada no frame 6.
+[TABELA] Tabela de páginas atualizada.
+[TRADUÇÃO] Endereço físico = frame 6 * 8192 + offset 6590
+[TRADUÇÃO] Endereço físico gerado: 0xD9BE
+[CONTEÚDO] Conteúdo acessado: 98 decimal / 0x62 hexadecimal
+
+[INSTRUÇÃO]
+Processo: P1 - Processo-A
+Endereço virtual gerado: 0x018B8
+Página virtual: 0
+Offset: 6328
+[PAGE FAULT] Página 0 não está na memória principal.
+[CARGA] Existe frame livre.
+[CARGA] Página 0 será carregada no frame 7.
+[TABELA] Tabela de páginas atualizada.
+[TRADUÇÃO] Endereço físico = frame 7 * 8192 + offset 6328
+[TRADUÇÃO] Endereço físico gerado: 0xF8B8
+[CONTEÚDO] Conteúdo acessado: 215 decimal / 0xD7 hexadecimal
+
+[INSTRUÇÃO]
+Processo: P2 - Processo-B
+Endereço virtual gerado: 0x0F70C
+Página virtual: 7
+Offset: 5900
+[PAGE FAULT] Página 7 não está na memória principal.
+[SUBSTITUIÇÃO FIFO] Memória principal cheia.
+[SUBSTITUIÇÃO FIFO] Frame escolhido como vítima: 0.
+[SUBSTITUIÇÃO FIFO] Removendo P1, página 5.
+[TABELA] Página antiga invalidada.
+[TABELA] Nova página carregada e tabela atualizada.
+[TRADUÇÃO] Endereço físico = frame 0 * 8192 + offset 5900
+[TRADUÇÃO] Endereço físico gerado: 0x170C
+[CONTEÚDO] Conteúdo acessado: 193 decimal / 0xC1 hexadecimal
+
+[INSTRUÇÃO]
+Processo: P1 - Processo-A
+Endereço virtual gerado: 0x02516
+Página virtual: 1
+Offset: 1302
+[PAGE FAULT] Página 1 não está na memória principal.
+[SUBSTITUIÇÃO FIFO] Memória principal cheia.
+[SUBSTITUIÇÃO FIFO] Frame escolhido como vítima: 1.
+[SUBSTITUIÇÃO FIFO] Removendo P2, página 3.
+[TABELA] Página antiga invalidada.
+[TABELA] Nova página carregada e tabela atualizada.
+[TRADUÇÃO] Endereço físico = frame 1 * 8192 + offset 1302
+[TRADUÇÃO] Endereço físico gerado: 0x2516
+[CONTEÚDO] Conteúdo acessado: 70 decimal / 0x46 hexadecimal
+
+[INSTRUÇÃO]
+Processo: P2 - Processo-B
+Endereço virtual gerado: 0x09E33
+Página virtual: 4
+Offset: 7731
+[PAGE FAULT] Página 4 não está na memória principal.
+[SUBSTITUIÇÃO FIFO] Memória principal cheia.
+[SUBSTITUIÇÃO FIFO] Frame escolhido como vítima: 2.
+[SUBSTITUIÇÃO FIFO] Removendo P1, página 2.
+[TABELA] Página antiga invalidada.
+[TABELA] Nova página carregada e tabela atualizada.
+[TRADUÇÃO] Endereço físico = frame 2 * 8192 + offset 7731
+[TRADUÇÃO] Endereço físico gerado: 0x5E33
+[CONTEÚDO] Conteúdo acessado: 181 decimal / 0xB5 hexadecimal
+
+[INSTRUÇÃO]
+Processo: P1 - Processo-A
+Endereço virtual gerado: 0x1125F
+Página virtual: 8
+Offset: 4703
+[PAGE FAULT] Página 8 não está na memória principal.
+[SUBSTITUIÇÃO FIFO] Memória principal cheia.
+[SUBSTITUIÇÃO FIFO] Frame escolhido como vítima: 3.
+[SUBSTITUIÇÃO FIFO] Removendo P2, página 9.
+[TABELA] Página antiga invalidada.
+[TABELA] Nova página carregada e tabela atualizada.
+[TRADUÇÃO] Endereço físico = frame 3 * 8192 + offset 4703
+[TRADUÇÃO] Endereço físico gerado: 0x725F
+[CONTEÚDO] Conteúdo acessado: 6 decimal / 0x06 hexadecimal
+
+[INSTRUÇÃO]
+Processo: P2 - Processo-B
+Endereço virtual gerado: 0x0468F
+Página virtual: 2
+Offset: 1679
+[PAGE FAULT] Página 2 não está na memória principal.
+[SUBSTITUIÇÃO FIFO] Memória principal cheia.
+[SUBSTITUIÇÃO FIFO] Frame escolhido como vítima: 4.
+[SUBSTITUIÇÃO FIFO] Removendo P1, página 6.
+[TABELA] Página antiga invalidada.
+[TABELA] Nova página carregada e tabela atualizada.
+[TRADUÇÃO] Endereço físico = frame 4 * 8192 + offset 1679
+[TRADUÇÃO] Endereço físico gerado: 0x868F
+[CONTEÚDO] Conteúdo acessado: 239 decimal / 0xEF hexadecimal
+
+[INSTRUÇÃO]
+Processo: P1 - Processo-A
+Endereço virtual gerado: 0x03031
+Página virtual: 1
+Offset: 4145
+[HIT] Página 1 já está na memória principal.
+[HIT] Página encontrada no frame 1.
+[TRADUÇÃO] Endereço físico = frame 1 * 8192 + offset 4145
+[TRADUÇÃO] Endereço físico gerado: 0x3031
+[CONTEÚDO] Conteúdo acessado: 97 decimal / 0x61 hexadecimal
+
+[INSTRUÇÃO]
+Processo: P2 - Processo-B
+Endereço virtual gerado: 0x0D95F
+Página virtual: 6
+Offset: 6495
+[HIT] Página 6 já está na memória principal.
+[HIT] Página encontrada no frame 6.
+[TRADUÇÃO] Endereço físico = frame 6 * 8192 + offset 6495
+[TRADUÇÃO] Endereço físico gerado: 0xD95F
+[CONTEÚDO] Conteúdo acessado: 3 decimal / 0x03 hexadecimal
+
+[THREAD] Processo-A finalizou.
+
+[THREAD] Processo-B finalizou.
+
+ESTADO DA MEMÓRIA PRINCIPAL
+----------------------------------------------------------------------
+Frame   Status      Processo    Página    Carga     Último    
+----------------------------------------------------------------------
+0       ocupado     P2          7         10        10        
+1       ocupado     P1          1         11        15        
+2       ocupado     P2          4         12        12        
+3       ocupado     P1          8         13        13        
+4       ocupado     P2          2         14        14        
+5       ocupado     P1          10        7         7         
+6       ocupado     P2          6         8         16        
+7       ocupado     P1          0         9         9         
+----------------------------------------------------------------------
+
+TABELAS DE PÁGINAS
+======================================================================
+
+Processo P1 - Processo-A
+Tamanho: 98304 bytes
+Páginas usadas: 12
+------------------------------------
+Página    Presente    Frame   
+------------------------------------
+0         sim         7       
+1         sim         1       
+2         não         -       
+3         não         -       
+4         não         -       
+5         não         -       
+6         não         -       
+7         não         -       
+8         sim         3       
+9         não         -       
+10        sim         5       
+11        não         -       
+
+Processo P2 - Processo-B
+Tamanho: 81920 bytes
+Páginas usadas: 10
+------------------------------------
+Página    Presente    Frame   
+------------------------------------
+0         não         -       
+1         não         -       
+2         sim         4       
+3         não         -       
+4         sim         2       
+5         não         -       
+6         sim         6       
+7         sim         0       
+8         não         -       
+9         não         -       
+
+ESTATÍSTICAS FINAIS
+======================================================================
+Total de acessos: 16
+Hits: 3
+Page faults: 13
+Cargas em frame livre: 8
+Substituições FIFO: 5
+Taxa de page fault: 81.25%
+======================================================================

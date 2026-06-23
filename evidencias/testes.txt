@@ -1,0 +1,143 @@
+Executando testes internos...
+
+[INSTRUÇÃO]
+Processo: P1 - Teste
+Endereço virtual gerado: 0x0607B
+Página virtual: 3
+Offset: 123
+[PAGE FAULT] Página 3 não está na memória principal.
+[CARGA] Existe frame livre.
+[CARGA] Página 3 será carregada no frame 0.
+[TABELA] Tabela de páginas atualizada.
+[TRADUÇÃO] Endereço físico = frame 0 * 8192 + offset 123
+[TRADUÇÃO] Endereço físico gerado: 0x007B
+[CONTEÚDO] Conteúdo acessado: 205 decimal / 0xCD hexadecimal
+
+[INSTRUÇÃO]
+Processo: P1 - Teste
+Endereço virtual gerado: 0x0607B
+Página virtual: 3
+Offset: 123
+[HIT] Página 3 já está na memória principal.
+[HIT] Página encontrada no frame 0.
+[TRADUÇÃO] Endereço físico = frame 0 * 8192 + offset 123
+[TRADUÇÃO] Endereço físico gerado: 0x007B
+[CONTEÚDO] Conteúdo acessado: 205 decimal / 0xCD hexadecimal
+
+[INSTRUÇÃO]
+Processo: P1 - Teste
+Endereço virtual gerado: 0x00000
+Página virtual: 0
+Offset: 0
+[PAGE FAULT] Página 0 não está na memória principal.
+[CARGA] Existe frame livre.
+[CARGA] Página 0 será carregada no frame 1.
+[TABELA] Tabela de páginas atualizada.
+[TRADUÇÃO] Endereço físico = frame 1 * 8192 + offset 0
+[TRADUÇÃO] Endereço físico gerado: 0x2000
+[CONTEÚDO] Conteúdo acessado: 31 decimal / 0x1F hexadecimal
+
+[INSTRUÇÃO]
+Processo: P1 - Teste
+Endereço virtual gerado: 0x02000
+Página virtual: 1
+Offset: 0
+[PAGE FAULT] Página 1 não está na memória principal.
+[CARGA] Existe frame livre.
+[CARGA] Página 1 será carregada no frame 2.
+[TABELA] Tabela de páginas atualizada.
+[TRADUÇÃO] Endereço físico = frame 2 * 8192 + offset 0
+[TRADUÇÃO] Endereço físico gerado: 0x4000
+[CONTEÚDO] Conteúdo acessado: 48 decimal / 0x30 hexadecimal
+
+[INSTRUÇÃO]
+Processo: P1 - Teste
+Endereço virtual gerado: 0x04000
+Página virtual: 2
+Offset: 0
+[PAGE FAULT] Página 2 não está na memória principal.
+[CARGA] Existe frame livre.
+[CARGA] Página 2 será carregada no frame 3.
+[TABELA] Tabela de páginas atualizada.
+[TRADUÇÃO] Endereço físico = frame 3 * 8192 + offset 0
+[TRADUÇÃO] Endereço físico gerado: 0x6000
+[CONTEÚDO] Conteúdo acessado: 65 decimal / 0x41 hexadecimal
+
+[INSTRUÇÃO]
+Processo: P1 - Teste
+Endereço virtual gerado: 0x06000
+Página virtual: 3
+Offset: 0
+[HIT] Página 3 já está na memória principal.
+[HIT] Página encontrada no frame 0.
+[TRADUÇÃO] Endereço físico = frame 0 * 8192 + offset 0
+[TRADUÇÃO] Endereço físico gerado: 0x0000
+[CONTEÚDO] Conteúdo acessado: 82 decimal / 0x52 hexadecimal
+
+[INSTRUÇÃO]
+Processo: P1 - Teste
+Endereço virtual gerado: 0x08000
+Página virtual: 4
+Offset: 0
+[PAGE FAULT] Página 4 não está na memória principal.
+[CARGA] Existe frame livre.
+[CARGA] Página 4 será carregada no frame 4.
+[TABELA] Tabela de páginas atualizada.
+[TRADUÇÃO] Endereço físico = frame 4 * 8192 + offset 0
+[TRADUÇÃO] Endereço físico gerado: 0x8000
+[CONTEÚDO] Conteúdo acessado: 99 decimal / 0x63 hexadecimal
+
+[INSTRUÇÃO]
+Processo: P1 - Teste
+Endereço virtual gerado: 0x0A000
+Página virtual: 5
+Offset: 0
+[PAGE FAULT] Página 5 não está na memória principal.
+[CARGA] Existe frame livre.
+[CARGA] Página 5 será carregada no frame 5.
+[TABELA] Tabela de páginas atualizada.
+[TRADUÇÃO] Endereço físico = frame 5 * 8192 + offset 0
+[TRADUÇÃO] Endereço físico gerado: 0xA000
+[CONTEÚDO] Conteúdo acessado: 116 decimal / 0x74 hexadecimal
+
+[INSTRUÇÃO]
+Processo: P1 - Teste
+Endereço virtual gerado: 0x0C000
+Página virtual: 6
+Offset: 0
+[PAGE FAULT] Página 6 não está na memória principal.
+[CARGA] Existe frame livre.
+[CARGA] Página 6 será carregada no frame 6.
+[TABELA] Tabela de páginas atualizada.
+[TRADUÇÃO] Endereço físico = frame 6 * 8192 + offset 0
+[TRADUÇÃO] Endereço físico gerado: 0xC000
+[CONTEÚDO] Conteúdo acessado: 133 decimal / 0x85 hexadecimal
+
+[INSTRUÇÃO]
+Processo: P1 - Teste
+Endereço virtual gerado: 0x0E000
+Página virtual: 7
+Offset: 0
+[PAGE FAULT] Página 7 não está na memória principal.
+[CARGA] Existe frame livre.
+[CARGA] Página 7 será carregada no frame 7.
+[TABELA] Tabela de páginas atualizada.
+[TRADUÇÃO] Endereço físico = frame 7 * 8192 + offset 0
+[TRADUÇÃO] Endereço físico gerado: 0xE000
+[CONTEÚDO] Conteúdo acessado: 150 decimal / 0x96 hexadecimal
+
+[INSTRUÇÃO]
+Processo: P1 - Teste
+Endereço virtual gerado: 0x10000
+Página virtual: 8
+Offset: 0
+[PAGE FAULT] Página 8 não está na memória principal.
+[SUBSTITUIÇÃO FIFO] Memória principal cheia.
+[SUBSTITUIÇÃO FIFO] Frame escolhido como vítima: 0.
+[SUBSTITUIÇÃO FIFO] Removendo P1, página 3.
+[TABELA] Página antiga invalidada.
+[TABELA] Nova página carregada e tabela atualizada.
+[TRADUÇÃO] Endereço físico = frame 0 * 8192 + offset 0
+[TRADUÇÃO] Endereço físico gerado: 0x0000
+[CONTEÚDO] Conteúdo acessado: 167 decimal / 0xA7 hexadecimal
+TODOS OS TESTES PASSARAM.
