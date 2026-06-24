@@ -1,4 +1,4 @@
-# Simulador de Memória Virtual — Trabalho GB
+# Simulador de Memória Virtual — Trabalho Grau B
 
 Projeto desenvolvido em Python para a disciplina de **Análise e Aplicação de Sistemas Operacionais**, com o objetivo de simular o funcionamento de um sistema de memória virtual paginada.
 
